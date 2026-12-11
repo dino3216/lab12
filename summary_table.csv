@@ -1,0 +1,3 @@
+Датасет,Epochs,Final G,Final D,Mean G,Mean D,D acc real,D acc fake,Минут
+MNIST,50,0.9051,1.3229,0.8958,1.3262,0.4119,0.781,12.57
+Fashion-MNIST,50,0.8874,1.3317,0.887,1.3306,0.372,0.8066,12.35

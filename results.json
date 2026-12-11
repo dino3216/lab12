@@ -1,0 +1,32 @@
+[
+  {
+    "dataset": "MNIST",
+    "tag": "mnist",
+    "epochs": 50,
+    "n_train": 60000,
+    "latent": 100,
+    "batch": 128,
+    "elapsed_min": 12.57,
+    "final_g_loss": 0.9051,
+    "final_d_loss": 1.3229,
+    "mean_g_loss": 0.8958,
+    "mean_d_loss": 1.3262,
+    "final_d_real_acc": 0.4119,
+    "final_d_fake_acc": 0.781
+  },
+  {
+    "dataset": "Fashion-MNIST",
+    "tag": "fashion",
+    "epochs": 50,
+    "n_train": 60000,
+    "latent": 100,
+    "batch": 128,
+    "elapsed_min": 12.35,
+    "final_g_loss": 0.8874,
+    "final_d_loss": 1.3317,
+    "mean_g_loss": 0.887,
+    "mean_d_loss": 1.3306,
+    "final_d_real_acc": 0.372,
+    "final_d_fake_acc": 0.8066
+  }
+]
